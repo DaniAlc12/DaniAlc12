@@ -30,7 +30,3 @@ Desarrollador de Aplicaciones Web enfocado en la creación de soluciones eficien
 
 *   **[FixIt] (https://github.com/DaniAlc12/FixItTFG):** FixIt es una solucion Full-Stack diseñada para la gestion eficiente de averias tecnicas en entornos empresariales o residenciales.
 *   **[FerroGest_Portfolio] (https://github.com/DaniAlc12/FerroGest_Portfolio):** FerroGest es una aplicación backend desarrollada en Java para la gestión integral de una flota de trenes. El proyecto está diseñado como una prueba de concepto para demostrar el dominio de la Programación Orientada a Objetos (POO), arquitecturas limpias y persistencia de datos relacional. 
-
-## 📈 Estadísticas
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=DaniAlc12&theme=tokyonight)](https://git.io/streak-stats)
